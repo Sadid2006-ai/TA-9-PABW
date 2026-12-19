@@ -1,0 +1,1 @@
+export { default } from '../../../../Modules/Dokumen/resources/js/pages/index';

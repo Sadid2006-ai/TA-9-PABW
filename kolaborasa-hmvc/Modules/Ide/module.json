@@ -1,0 +1,11 @@
+{
+    "name": "Ide",
+    "alias": "ide",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Ide\\Providers\\IdeServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/ide",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Ide\\": "app/",
+            "Modules\\Ide\\Database\\Factories\\": "database/factories/",
+            "Modules\\Ide\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Ide\\Tests\\": "tests/"
+        }
+    }
+}

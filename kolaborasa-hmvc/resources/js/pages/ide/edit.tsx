@@ -1,0 +1,1 @@
+export { default } from '../../../../Modules/Ide/resources/js/pages/edit';
